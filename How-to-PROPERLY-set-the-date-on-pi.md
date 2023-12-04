@@ -21,7 +21,7 @@ Systemctl restart systemd-timesyncd.service
 Then, in order to reset the sync interval to 0 : 
 Timedatectl set-ntp false
 Timedatectl set-ntp true 
-(This is done in order to force timesync to resync with the ntp server instantly. If that is not done then the interval between two separate timesync requests will be so big that one will have to wait ages before seeing if the new config works)
+This is done in order to force timesync to resync with the ntp server instantly. If that is not done then the interval between two separate timesync requests will be so big that one will have to wait ages before seeing if the new config works.
 
 To check the new configuration's status, simply type in this command : 
 timedatectl timesync-status
