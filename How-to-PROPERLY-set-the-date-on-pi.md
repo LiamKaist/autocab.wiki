@@ -2,7 +2,7 @@ If you do not want to install a workaround such as htpdate on your raspberry pi,
 I will write a small guide here, in the near future.
 
 
-#Install an NTP server on your computer
+# Install an NTP server on your computer
 
 I have installed ntp on my computer , it opened a port 123 on my computer 
 I can use sudo ntpdate -u localhost to query the server and get my own time and date
